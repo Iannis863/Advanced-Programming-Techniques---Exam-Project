@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml" fx:controller="controller.JournalistController" prefWidth="600" prefHeight="500">
+    <Label text="Feed" style="-fx-font-weight: bold;"/>
+    <ListView fx:id="feedList" prefHeight="150"/>
+
+    <Label text="My Notes" style="-fx-font-weight: bold;"/>
+    <ListView fx:id="notesList" prefHeight="150"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="noteTextField" HBox.hgrow="ALWAYS" promptText="Enter note text..."/>
+        <Button text="Add Note" onAction="#handleAddNote"/>
+        <Button text="Update Note" onAction="#handleUpdateNote"/>
+    </HBox>
+
+    <Label text="Subscribed Keywords" style="-fx-font-weight: bold;"/>
+    <ListView fx:id="keywordList" prefHeight="100"/>
+
+    <HBox spacing="10">
+        <TextField fx:id="keywordSearchField" HBox.hgrow="ALWAYS" promptText="Search keywords..."/>
+        <ListView fx:id="keywordSuggestions" visible="false" managed="false" prefHeight="100"/>
+        <Button text="Subscribe" onAction="#handleSubscribe"/>
+    </HBox>
+</VBox>
