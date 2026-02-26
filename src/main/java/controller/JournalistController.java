@@ -113,3 +113,5 @@ public class JournalistController implements Observer {
         }
     }
 }
+
+// change
